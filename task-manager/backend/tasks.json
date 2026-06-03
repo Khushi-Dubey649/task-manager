@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1780430974858",
+    "title": "project",
+    "description": "java project",
+    "dueDate": "2026-06-05",
+    "completed": true
+  },
+  {
+    "id": "1780431838533",
+    "title": "Learn React",
+    "description": "Hooks",
+    "dueDate": "2026-06-04",
+    "completed": false
+  },
+  {
+    "id": "1780431872386",
+    "title": "Revise JS",
+    "description": "interview questions",
+    "dueDate": "2026-06-05",
+    "completed": false
+  },
+  {
+    "id": "1780434662952",
+    "title": "Write a research paper ",
+    "description": "Waste Classification ",
+    "dueDate": "2026-05-22",
+    "completed": true
+  }
+]
