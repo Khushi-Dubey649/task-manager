@@ -1,16 +1,107 @@
-# React + Vite
+# Task Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack Task Manager application built using React, Vite, Node.js, and Express. The application allows users to create, view, update, and delete tasks through a simple and responsive user interface.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Add new tasks
+* View all tasks
+* Mark tasks as completed
+* Delete tasks
+* REST API integration
+* Responsive user interface
+* Data persistence using JSON storage
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Frontend
 
-## Expanding the ESLint configuration
+* React
+* Vite
+* CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Backend
+
+* Node.js
+* Express.js
+
+### Data Storage
+
+* JSON File (`tasks.json`)
+
+## Project Structure
+
+task-manager/
+├── frontend/
+│ ├── src/
+│ ├── public/
+│ └── package.json
+│
+├── backend/
+│ ├── server.js
+│ ├── tasks.json
+│ └── package.json
+│
+└── README.md
+
+## Installation and Setup
+
+### Clone the Repository
+
+git clone https://github.com/Khushi-Dubey649/task-manager.git
+
+### Backend Setup
+
+cd backend
+
+npm install
+
+npm start
+
+Backend runs on:
+
+http://localhost:5000
+
+### Frontend Setup
+
+cd frontend
+
+npm install
+
+npm run dev
+
+Frontend runs on:
+
+http://localhost:5173
+
+## API Endpoints
+
+### Get All Tasks
+
+GET /tasks
+
+### Create Task
+
+POST /tasks
+
+### Update Task
+
+PUT /tasks/:id
+
+### Delete Task
+
+DELETE /tasks/:id
+
+## Future Enhancements
+
+* User Authentication
+* MongoDB Integration
+* Task Categories
+* Due Dates and Reminders
+* Search and Filter Tasks
+
+## Author
+
+Khushi Dubey
+
+GitHub: https://github.com/Khushi-Dubey649
