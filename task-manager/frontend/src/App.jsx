@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import axios from "axios";
 
-const API_URL = "http://localhost:5000/tasks";
+const API_URL = "https://task-manager-api-j18j.onrender.com";
 
 function App() {
   const [tasks, setTasks] = useState([]);
